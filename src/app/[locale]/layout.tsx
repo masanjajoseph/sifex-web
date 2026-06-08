@@ -88,33 +88,6 @@ export default async function LocaleLayout({ children, params }: Props) {
         <link rel="preconnect" href="https://images.unsplash.com" />
         <link rel="preconnect" href="https://cdn.sanity.io" />
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Organization",
-              name: "SIFEX",
-              url: process.env.NEXT_PUBLIC_SITE_URL || "https://sifex.co.tz",
-              logo: `${process.env.NEXT_PUBLIC_SITE_URL || "https://sifex.co.tz"}/logo.png`,
-              description: "International shipping and logistics company connecting China, Dubai, and Tanzania.",
-              address: [
-                { "@type": "PostalAddress", addressLocality: "Dar es Salaam", addressCountry: "TZ" },
-                { "@type": "PostalAddress", addressLocality: "Guangzhou", addressCountry: "CN" },
-                { "@type": "PostalAddress", addressLocality: "Dubai", addressCountry: "AE" },
-              ],
-              contactPoint: {
-                "@type": "ContactPoint",
-                telephone: "+255-688-930-963",
-                contactType: "customer service",
-                email: "info@sifex.co.tz",
-              },
-              sameAs: [
-                "https://wa.me/255688930963",
-              ],
-            }),
-          }}
-        />
       </head>
       <body className="min-h-screen bg-white dark:bg-dark-900 text-dark-700 dark:text-dark-50 antialiased">
         <NextIntlClientProvider messages={messages}>
@@ -126,6 +99,33 @@ export default async function LocaleLayout({ children, params }: Props) {
               <Footer />
               <WhatsAppButton />
               <Toaster />
+              <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{
+                  __html: JSON.stringify({
+                    "@context": "https://schema.org",
+                    "@type": "Organization",
+                    name: "SIFEX",
+                    url: process.env.NEXT_PUBLIC_SITE_URL || "https://sifex.co.tz",
+                    logo: `${process.env.NEXT_PUBLIC_SITE_URL || "https://sifex.co.tz"}/logo.png`,
+                    description: "International shipping and logistics company connecting China, Dubai, and Tanzania.",
+                    address: [
+                      { "@type": "PostalAddress", addressLocality: "Dar es Salaam", addressCountry: "TZ" },
+                      { "@type": "PostalAddress", addressLocality: "Guangzhou", addressCountry: "CN" },
+                      { "@type": "PostalAddress", addressLocality: "Dubai", addressCountry: "AE" },
+                    ],
+                    contactPoint: {
+                      "@type": "ContactPoint",
+                      telephone: "+255-688-930-963",
+                      contactType: "customer service",
+                      email: "info@sifex.co.tz",
+                    },
+                    sameAs: [
+                      "https://wa.me/255688930963",
+                    ],
+                  }),
+                }}
+              />
             </CMSProvider>
           </ThemeProvider>
         </NextIntlClientProvider>
