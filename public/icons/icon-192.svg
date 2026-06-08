@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="32" fill="#e00023"/>
+  <g transform="translate(64, 48)">
+    <rect x="8" y="16" width="48" height="32" rx="4" fill="white" opacity="0.9"/>
+    <path d="M16 48 L16 88 L48 88 L48 48" fill="none" stroke="white" stroke-width="4" opacity="0.9"/>
+    <rect x="12" y="68" width="40" height="6" rx="2" fill="white" opacity="0.6"/>
+    <path d="M0 36 L64 36" stroke="white" stroke-width="3" opacity="0.5"/>
+    <path d="M8 36 L12 28 L16 36" fill="white" opacity="0.5"/>
+    <path d="M48 36 L52 28 L56 36" fill="white" opacity="0.5"/>
+  </g>
+  <text x="96" y="156" font-family="Arial" font-size="28" font-weight="bold" fill="white" text-anchor="middle">SIFEX</text>
+</svg>
